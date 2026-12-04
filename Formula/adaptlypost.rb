@@ -5,23 +5,23 @@ class Adaptlypost < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/adaptlypost/adaptlypost-cli/releases/download/v0.35.0/adaptlypost_0.35.0_darwin_arm64.tar.gz"
-      sha256 "99351744b1b7b3f474a33046d402ecfd4617bcfae7f68802bb82fc85987ef90e"
+      url "https://github.com/adaptlypost/adaptlypost-cli/releases/download/v0.36.0/adaptlypost_0.36.0_darwin_arm64.tar.gz"
+      sha256 "34feb90836f2ef730a20c514afdbb31571cfea89d76d318da144f784f83a400e"
     end
     on_intel do
-      url "https://github.com/adaptlypost/adaptlypost-cli/releases/download/v0.35.0/adaptlypost_0.35.0_darwin_x64.tar.gz"
-      sha256 "4ef17e7936f2aaf81e6b1c07ab43421c34e369f5de356be4c4caa57696338d1d"
+      url "https://github.com/adaptlypost/adaptlypost-cli/releases/download/v0.36.0/adaptlypost_0.36.0_darwin_x64.tar.gz"
+      sha256 "f596db61db66d6aa26ecdc7bf0a70a55829b15e857bcf12e699baf8f27bff917"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/adaptlypost/adaptlypost-cli/releases/download/v0.35.0/adaptlypost_0.35.0_linux_arm64.tar.gz"
-      sha256 "4f976c8d8e9fac9881f7f457662810dc0f81f8254b347eca01600ec4565d5c80"
+      url "https://github.com/adaptlypost/adaptlypost-cli/releases/download/v0.36.0/adaptlypost_0.36.0_linux_arm64.tar.gz"
+      sha256 "2e4d963dc0d5d3f84b42139e01d83c888b61e88dc9fcb28fd10c15a18946ca20"
     end
     on_intel do
-      url "https://github.com/adaptlypost/adaptlypost-cli/releases/download/v0.35.0/adaptlypost_0.35.0_linux_x64.tar.gz"
-      sha256 "812f21b91f490cb4e281e0b1cb74cf75f57c6eee6cac70f8fdfad76d8ef20dd1"
+      url "https://github.com/adaptlypost/adaptlypost-cli/releases/download/v0.36.0/adaptlypost_0.36.0_linux_x64.tar.gz"
+      sha256 "3c4d0e97d23bd8ca520b11202b832f2191e8d5a5e6a6d3f9c77a9a3d1a5b04f8"
     end
   end
 
